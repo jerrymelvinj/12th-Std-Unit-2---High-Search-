@@ -1,0 +1,24 @@
+{
+  "name": "nedunalvadai-lyric-video",
+  "version": "1.0.0",
+  "description": "Nedunalvadai (Nakkeerar) — 12th Std Tamil memory poem lyric video built with Remotion",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render Nedunalvadai out/nedunalvadai-1080p.mp4",
+    "still": "remotion still Nedunalvadai out/still.png",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "^4.0.549",
+    "@remotion/noise": "^4.0.549",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}
